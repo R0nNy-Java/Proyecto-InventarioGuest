@@ -1,0 +1,102 @@
+[
+  {
+    "id": "u_68e5b4ef",
+    "username": "root",
+    "email": "root@local",
+    "role": "ADMIN",
+    "salt": "mqs1d/CwiS9RbV9ZjQ1D5g==",
+    "password": "55N61ZzJryQyn0QtaEcJeWgnw5+0FKMmwmafyQWRPzA=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_3d66db5e",
+    "username": "arielito1235",
+    "email": "arielnakano@gmail.com",
+    "role": "AUXILIAR",
+    "salt": "qKpVHC23+Iw4X5bXvZnBhA==",
+    "password": "RVgZ5Q6O9L0+V5u5DFBB8QpGmWoDSninbSRyX/50qG4=",
+    "failed_attempts": 0,
+    "locked_until": 0,
+    "nombre": "arielito1235",
+    "recovery_code": "413",
+    "cedula": "1752158756"
+  },
+  {
+    "id": "u_0c26bee7",
+    "username": "sapo",
+    "email": "sapito1235@gmail.com",
+    "role": "AUXILIAR",
+    "salt": "EQeXKLdAa4kbpxXyWvjNvw==",
+    "password": "jrQzQJjlyRQbVEMPF+LIQRJITvv2eTpLXNe6S29W7F4=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_f1921d6d",
+    "username": "leito",
+    "nombre": "leandro",
+    "apellido": "onate",
+    "telefono": "0997269995",
+    "email": "monate193@gmail.com",
+    "cedula": "0150273019",
+    "role": "AUXILIAR",
+    "salt": "5nNrjlqQo/S7KVZyl9/aBA==",
+    "password": "Nu0XgD+zZ8Cqi7Dj4oxbXV2+CfHQiv9FrEKLJx+pESQ=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_9ea9b3c4",
+    "username": "ejem.1254",
+    "nombre": "Ejemplo",
+    "apellido": "user",
+    "telefono": "2020212",
+    "email": "ejemplo@gmail.com",
+    "cedula": "1752158756",
+    "role": "AUXILIAR",
+    "salt": "K72zThVv4xnvjOnYlKlcdA==",
+    "password": "A+HkDxxPb3rNiC/AnfPI6dnUZ1YuwIrINkN4Eq2qzfA=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_87d1df0b",
+    "username": "ejemplo",
+    "nombre": "ejemplo",
+    "apellido": "2",
+    "telefono": "0987896129",
+    "email": "ejemplouser@gmail.com",
+    "cedula": "1752158745",
+    "role": "AUXILIAR",
+    "salt": "JAeS2qN64ATOtiNZtSQS2Q==",
+    "password": "Wv6CV78Y9YNXRI5J9WD6kHSEJecJlhUqf/Ap1fuQ68U=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_8eda2e14",
+    "username": "USERAUX",
+    "nombre": "USER",
+    "apellido": "AUX",
+    "telefono": "2020212",
+    "email": "useraux@gmail.com",
+    "cedula": "1752158756",
+    "role": "AUXILIAR",
+    "salt": "Nue0c+eeMNkd7Qq7v4kmNw==",
+    "password": "E4IkFWfWalFeMajKavdxGvrdgyQr35mlLdzTn5Q+kH0=",
+    "failed_attempts": 0,
+    "locked_until": 0
+  },
+  {
+    "id": "u_0a6a797e",
+    "nombre": "administrador",
+    "username": "admin",
+    "email": "arielnakano@gmail.com",
+    "salt": "fEe8lRwSvF2/LTtZK21/Dg==",
+    "password": "NGmmVoLnJ1l6dA4G6P0kUB6hxVDzObqzTbtoHNzq6j0=",
+    "role": "ADMIN",
+    "failed_attempts": 0,
+    "locked_until": 0
+  }
+]

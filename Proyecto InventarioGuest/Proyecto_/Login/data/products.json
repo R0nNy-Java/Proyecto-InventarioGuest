@@ -1,0 +1,38 @@
+[
+  {
+    "id": "prod_24fcaec3",
+    "nombre": "Zanahorias",
+    "categoria_id": "cat_07eecae3",
+    "stock": 120,
+    "stock_minimo": 50,
+    "precio": 0.25,
+    "fecha_creacion": "2026-02-18 18:11:17"
+  },
+  {
+    "id": "prod_4d61a1bc",
+    "nombre": "Croquetas",
+    "categoria_id": "cat_951f2024",
+    "stock": 300,
+    "stock_minimo": 150,
+    "precio": 10.0,
+    "fecha_creacion": "2026-02-18 18:15:32"
+  },
+  {
+    "id": "prod_dd4387ef",
+    "nombre": "Asus Rog Strix",
+    "categoria_id": "cat_03d5f4c1",
+    "stock": 8,
+    "stock_minimo": 5,
+    "precio": 1.284,
+    "fecha_creacion": "2026-02-18 18:16:25"
+  },
+  {
+    "id": "prod_590ff6b5",
+    "nombre": "Olimpia",
+    "categoria_id": "cat_a7c9915f",
+    "stock": 80,
+    "stock_minimo": 32,
+    "precio": 2.5,
+    "fecha_creacion": "2026-02-18 18:17:22"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cat_07eecae3",
+    "nombre": "Verduras",
+    "descripcion": "Comida",
+    "fecha_creacion": "2026-02-18 18:11:41"
+  },
+  {
+    "id": "cat_03d5f4c1",
+    "nombre": "Tecnologia",
+    "descripcion": "Electronica",
+    "fecha_creacion": "2026-02-18 18:12:20"
+  },
+  {
+    "id": "cat_a7c9915f",
+    "nombre": "Limpieza",
+    "descripcion": "Casa",
+    "fecha_creacion": "2026-02-18 18:13:34"
+  },
+  {
+    "id": "cat_951f2024",
+    "nombre": "Mascotas",
+    "descripcion": "Croquetas",
+    "fecha_creacion": "2026-02-18 18:14:23"
+  }
+]

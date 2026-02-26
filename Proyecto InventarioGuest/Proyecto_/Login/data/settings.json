@@ -1,0 +1,15 @@
+{
+  "theme": "cordillera",
+  "app_name": "Inventario Guest",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "email": "inventarioguest@gmail.com",
+    "password": "ynuq rkxn ndtm atqm",
+    "use_tls": true
+  },
+  "accessibility": {
+    "tts_enabled": true
+  },
+  "stock_alert_threshold": 21
+}

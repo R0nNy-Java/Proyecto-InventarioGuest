@@ -1,0 +1,820 @@
+[
+  {
+    "id": "m_fc325db6",
+    "user_id": "u_21ad4da0",
+    "username": "adrian",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-12 10:26:30"
+  },
+  {
+    "id": "m_8e4ba9ff",
+    "user_id": "u_21ad4da0",
+    "username": "adrian",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de arielito1235 a ADMIN",
+    "producto_id": null,
+    "fecha": "2026-02-12 10:27:56"
+  },
+  {
+    "id": "m_525f7cfa",
+    "user_id": "u_21ad4da0",
+    "username": "adrian",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-12 10:28:11"
+  },
+  {
+    "id": "m_ba8d5ba5",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ACTUALIZAR_DATOS",
+    "descripcion": "Actualizó sus datos",
+    "producto_id": null,
+    "fecha": "2026-02-12 11:00:00"
+  },
+  {
+    "id": "m_1c56643b",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-12 11:00:08"
+  },
+  {
+    "id": "m_1650f13d",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ACTUALIZAR_DATOS",
+    "descripcion": "Actualizó sus datos y contraseña",
+    "producto_id": null,
+    "fecha": "2026-02-12 11:04:20"
+  },
+  {
+    "id": "m_3d6e9bdd",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ACTUALIZAR_DATOS",
+    "descripcion": "Actualizó sus datos y contraseña",
+    "producto_id": null,
+    "fecha": "2026-02-12 11:04:38"
+  },
+  {
+    "id": "m_e766950f",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-12 11:04:47"
+  },
+  {
+    "id": "m_dbb28d85",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario adrian",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:23"
+  },
+  {
+    "id": "m_4b98ba12",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario CarlosU",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:29"
+  },
+  {
+    "id": "m_332e1a63",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin1",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:41"
+  },
+  {
+    "id": "m_8c0c0789",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin2",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:44"
+  },
+  {
+    "id": "m_4ba2ae72",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin3",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:48"
+  },
+  {
+    "id": "m_6d90fb2e",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin4",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:55:51"
+  },
+  {
+    "id": "m_6afddbc6",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-17 14:56:37"
+  },
+  {
+    "id": "m_06a34057",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-17 15:14:39"
+  },
+  {
+    "id": "m_98f3fcb6",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "BACKUP",
+    "descripcion": "Generó copia de seguridad: backup_20260218_153441",
+    "producto_id": null,
+    "fecha": "2026-02-18 15:34:41"
+  },
+  {
+    "id": "m_192e707a",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_PRODUCTO",
+    "descripcion": "Creó producto Laptop",
+    "producto_id": "prod_9d858705",
+    "fecha": "2026-02-18 15:35:46"
+  },
+  {
+    "id": "m_7a3f1a46",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 15:37:54"
+  },
+  {
+    "id": "m_00147670",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de arielito1235 a USUARIO",
+    "producto_id": null,
+    "fecha": "2026-02-18 15:40:36"
+  },
+  {
+    "id": "m_1114785a",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 15:40:40"
+  },
+  {
+    "id": "m_0233027d",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 15:48:14"
+  },
+  {
+    "id": "m_c1839d04",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 15:48:19"
+  },
+  {
+    "id": "m_69a35060",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 15:51:44"
+  },
+  {
+    "id": "m_bd985666",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 15:52:24"
+  },
+  {
+    "id": "m_2d084926",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 16:00:00"
+  },
+  {
+    "id": "m_847274e8",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 16:02:55"
+  },
+  {
+    "id": "m_c0938f73",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 16:03:26"
+  },
+  {
+    "id": "m_30790162",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario bartolito",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:04:27"
+  },
+  {
+    "id": "m_bfbbaae9",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario Ariel_2006",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:04:31"
+  },
+  {
+    "id": "m_0d3284e2",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user10",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:04:34"
+  },
+  {
+    "id": "m_fd3cb9dc",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin5",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:04:56"
+  },
+  {
+    "id": "m_2a3e4263",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin6",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:00"
+  },
+  {
+    "id": "m_e6f3b2e5",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin7",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:04"
+  },
+  {
+    "id": "m_bdb39ebf",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin8",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:08"
+  },
+  {
+    "id": "m_4d5a33c4",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin9",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:13"
+  },
+  {
+    "id": "m_e174e3ae",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario admin10",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:16"
+  },
+  {
+    "id": "m_bec9f0a1",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user1",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:20"
+  },
+  {
+    "id": "m_24b54f15",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user2",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:05:23"
+  },
+  {
+    "id": "m_3ea5da9f",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user3",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:08"
+  },
+  {
+    "id": "m_4cb768ca",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user4",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:13"
+  },
+  {
+    "id": "m_6be91d40",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user5",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:22"
+  },
+  {
+    "id": "m_57014c5c",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user6",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:27"
+  },
+  {
+    "id": "m_39ab7ce7",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user7",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:30"
+  },
+  {
+    "id": "m_8ca36793",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user8",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:33"
+  },
+  {
+    "id": "m_5d4d06a5",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario user9",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:06:37"
+  },
+  {
+    "id": "m_4adfe9cc",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "BACKUP",
+    "descripcion": "Generó copia de seguridad: backup_20260218_160738",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:07:38"
+  },
+  {
+    "id": "m_6a2a9ed8",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:08:41"
+  },
+  {
+    "id": "m_f0a5499c",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 16:19:39"
+  },
+  {
+    "id": "m_62db5bb1",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:22:57"
+  },
+  {
+    "id": "m_8d9dc02a",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:23:05"
+  },
+  {
+    "id": "m_9a36791f",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 16:27:08"
+  },
+  {
+    "id": "m_3948393c",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-18 16:28:02"
+  },
+  {
+    "id": "m_aa09eda6",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-18 18:09:35"
+  },
+  {
+    "id": "m_da209413",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_PRODUCTO",
+    "descripcion": "Eliminó producto Laptop",
+    "producto_id": null,
+    "fecha": "2026-02-18 18:10:08"
+  },
+  {
+    "id": "m_7104f81f",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_PRODUCTO",
+    "descripcion": "Creó producto Zanahorias",
+    "producto_id": "prod_24fcaec3",
+    "fecha": "2026-02-18 18:11:17"
+  },
+  {
+    "id": "m_4d8c09b6",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_CATEGORIA",
+    "descripcion": "Creó categoría Verduras",
+    "producto_id": null,
+    "fecha": "2026-02-18 18:11:41"
+  },
+  {
+    "id": "m_4daa77a4",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_CATEGORIA",
+    "descripcion": "Creó categoría Tecnologia",
+    "producto_id": null,
+    "fecha": "2026-02-18 18:12:20"
+  },
+  {
+    "id": "m_829c9486",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_CATEGORIA",
+    "descripcion": "Creó categoría Limpieza",
+    "producto_id": null,
+    "fecha": "2026-02-18 18:13:34"
+  },
+  {
+    "id": "m_44c69f8a",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_CATEGORIA",
+    "descripcion": "Creó categoría Mascotas",
+    "producto_id": null,
+    "fecha": "2026-02-18 18:14:23"
+  },
+  {
+    "id": "m_7e3776a2",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "EDITAR_PRODUCTO",
+    "descripcion": "Editó producto Zanahorias",
+    "producto_id": "prod_24fcaec3",
+    "fecha": "2026-02-18 18:14:37"
+  },
+  {
+    "id": "m_cf71c36e",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_PRODUCTO",
+    "descripcion": "Creó producto Croquetas",
+    "producto_id": "prod_4d61a1bc",
+    "fecha": "2026-02-18 18:15:32"
+  },
+  {
+    "id": "m_2a0acdff",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_PRODUCTO",
+    "descripcion": "Creó producto Asus Rog Strix",
+    "producto_id": "prod_dd4387ef",
+    "fecha": "2026-02-18 18:16:25"
+  },
+  {
+    "id": "m_aaf3a667",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CREAR_PRODUCTO",
+    "descripcion": "Creó producto Olimpia",
+    "producto_id": "prod_590ff6b5",
+    "fecha": "2026-02-18 18:17:22"
+  },
+  {
+    "id": "m_ac38df1a",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 10:09:27"
+  },
+  {
+    "id": "m_08f0f3f4",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "ELIMINAR_USUARIO",
+    "descripcion": "Eliminó al usuario adrian",
+    "producto_id": null,
+    "fecha": "2026-02-19 10:42:29"
+  },
+  {
+    "id": "m_33f7de39",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 10:42:48"
+  },
+  {
+    "id": "m_eb0e0c60",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 10:43:58"
+  },
+  {
+    "id": "m_9fb680ea",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 14:04:57"
+  },
+  {
+    "id": "m_280e13aa",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de arielito1235 a ADMIN",
+    "producto_id": null,
+    "fecha": "2026-02-19 14:08:48"
+  },
+  {
+    "id": "m_2e66c1ac",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 14:08:54"
+  },
+  {
+    "id": "m_3ca378ee",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 14:09:17"
+  },
+  {
+    "id": "m_8247de4c",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de arielito1235 a USUARIO",
+    "producto_id": null,
+    "fecha": "2026-02-19 14:09:58"
+  },
+  {
+    "id": "m_66c70057",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 14:10:09"
+  },
+  {
+    "id": "m_92839c75",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 14:15:00"
+  },
+  {
+    "id": "m_d870e180",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 14:32:55"
+  },
+  {
+    "id": "m_2b2afc8b",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 14:36:44"
+  },
+  {
+    "id": "m_05e15ed4",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 15:04:02"
+  },
+  {
+    "id": "m_ae8f59b4",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-19 15:04:21"
+  },
+  {
+    "id": "m_f6a4cbce",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 15:12:29"
+  },
+  {
+    "id": "m_cf17e27d",
+    "user_id": "u_3d66db5e",
+    "username": "arielito1235",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-19 15:12:29"
+  },
+  {
+    "id": "m_fdbea518",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-23 11:17:13"
+  },
+  {
+    "id": "m_7cb23f29",
+    "user_id": "u_f1921d6d",
+    "username": "leito",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "fecha": "2026-02-23 11:39:03"
+  },
+  {
+    "id": "m_db77782b",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de leito a ADMIN",
+    "producto_id": null,
+    "fecha": "2026-02-23 11:39:33"
+  },
+  {
+    "id": "m_319e89f2",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-23 11:40:10"
+  },
+  {
+    "id": "m_9648fd6d",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 17:43:57"
+  },
+  {
+    "id": "m_87c3c625",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 18:11:07"
+  },
+  {
+    "id": "m_9193032d",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de arielito1235 a AUXILIAR",
+    "producto_id": null,
+    "fecha": "2026-02-25 18:15:24"
+  },
+  {
+    "id": "m_3d90a065",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 18:15:33"
+  },
+  {
+    "id": "m_77b6f96d",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 18:48:57"
+  },
+  {
+    "id": "m_5d1043e4",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "CAMBIAR_ROL",
+    "descripcion": "Cambió rol de USERAUX a AUXILIAR",
+    "producto_id": null,
+    "fecha": "2026-02-25 19:04:50"
+  },
+  {
+    "id": "m_33e51f4b",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 19:06:04"
+  },
+  {
+    "id": "m_96387cd2",
+    "user_id": "u_68e5b4ef",
+    "username": "root",
+    "tipo": "LOGOUT",
+    "descripcion": "Cerró sesión",
+    "producto_id": null,
+    "fecha": "2026-02-25 19:47:56"
+  }
+]
